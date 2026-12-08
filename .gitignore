@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Turborepo & Build Outputs
+.turbo/
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+coverage/
+
+# Expo & Native Builds
+.expo/
+.expo-shared/
+web-build/
+/apps/mobile/ios/
+/apps/mobile/android/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.apk
+*.aab
+*.ipa
+
+# Environment & Secrets (never commit real credentials)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+!.env.example
+!.env.*.example
+supabase/.env
+
+# Supabase Local Runtime
+supabase/.branches/
+supabase/.temp/
+.supabase/
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
